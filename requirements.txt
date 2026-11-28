@@ -5,6 +5,8 @@ requests
 geopandas
 shapely
 rasterio
+affine
 matplotlib
 jupyter
+nbformat
 pytest
