@@ -7,6 +7,9 @@ Sources (all public, no key needed):
   walking and motorised friction (minutes per metre), and MAP's own travel time to healthcare (minutes).
 - WorldPop 2020, 1 km, UN-adjusted (CC BY 4.0): people per cell.
 - geoBoundaries ADM1/ADM2 (CC BY 4.0): provinces and districts.
+- Copernicus DEM GLO-90 (90 m elevation), (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018,
+  provided under COPERNICUS by the European Union and ESA; free to use with attribution. Public tiles on AWS.
+- NISR EICV7 Poverty Profile (2025): district poverty rates, 2024 (survey) and 2017 (modelled), Annex B.
 """
 
 import json
@@ -31,6 +34,18 @@ WORLDPOP_URL = (
 )
 GEOBOUNDARIES_API = "https://www.geoboundaries.org/api/current/gbOpen/RWA/{level}/"
 MAP_WCS = "https://data.malariaatlas.org/geoserver/ows"
+
+DEM_TILE_URL = (
+    "https://copernicus-dem-90m.s3.amazonaws.com/"
+    "Copernicus_DSM_COG_30_{lat}_00_{lon}_00_DEM/Copernicus_DSM_COG_30_{lat}_00_{lon}_00_DEM.tif"
+)
+# 1x1 degree tiles named by their lower-left corner ('S02_E029' covers lat -2 to -1, lon 29 to 30).
+# Rwanda spans lat -2.84 to -1.05 and lon 28.86 to 30.90, so six tiles cover it.
+DEM_TILES: list[tuple[str, str]] = [(lat, lon) for lat in ("S02", "S03") for lon in ("E028", "E029", "E030")]
+# The www. host serves a certificate for a different name; the bare host serves the same file correctly.
+EICV7_POVERTY_PROFILE_URL = (
+    "https://statistics.gov.rw/sites/default/files/documents/2025-07/EICV7_Poverty%20Profile.pdf"
+)
 
 # Our short name -> MAP coverage id
 MAP_COVERAGES: dict[str, str] = {
@@ -111,4 +126,9 @@ def fetch_all() -> dict[str, Path]:
     }
     for name in MAP_COVERAGES:
         paths[name] = fetch_map_surface(name)
+    for lat, lon in DEM_TILES:  # one key per tile, e.g. "dem_S02_E029"
+        paths[f"dem_{lat}_{lon}"] = cached_download(
+            DEM_TILE_URL.format(lat=lat, lon=lon), config.RAW_DIR / "dem" / f"copernicus_dem90_{lat}_{lon}.tif")
+    paths["eicv7_poverty_profile"] = cached_download(
+        EICV7_POVERTY_PROFILE_URL, config.RAW_DIR / "poverty" / "EICV7_Poverty_Profile.pdf")
     return paths

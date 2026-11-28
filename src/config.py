@@ -20,3 +20,6 @@ POPULATION_YEAR: int = 2020  # WorldPop UN-adjusted 1 km; closest available year
 
 # Travel-time thresholds (minutes) used in summaries.
 THRESHOLDS_MIN: list[int] = [30, 60, 120]
+
+# Approximate centre of Kigali (Nyarugenge business district), used to measure remoteness as drive time to the capital.
+KIGALI_CENTRE_LONLAT: tuple[float, float] = (30.0619, -1.9441)
