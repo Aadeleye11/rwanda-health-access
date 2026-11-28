@@ -92,3 +92,11 @@ def test_parse_annex_b_reads_rows_and_checks_decrease():
     assert national["poverty_2024"] == 27.4
     with pytest.raises(ValueError, match="disagrees"):
         context.parse_annex_b(ANNEX_B_SAMPLE.replace("51.4", "41.4") + "\n".join(lines))
+
+
+def test_weighted_median():
+    ids = np.array([[0, 0, 0, 1]])
+    pop = np.array([[1.0, 1.0, 10.0, 0.0]])
+    values = np.array([[5.0, 50.0, 20.0, 99.0]])
+    assert districts.weighted_median(values, pop, ids, 0) == 20.0  # 10 of 12 people are at 20 min
+    assert np.isnan(districts.weighted_median(values, pop, ids, 1))  # no residents

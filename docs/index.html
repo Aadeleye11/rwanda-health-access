@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How far is care? Walking time to health centres in Rwanda</title>
+  <meta name="description" content="Who in Rwanda lives far from a health centre, where they are, and where new health centres would help most. Interactive explorer.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <!-- 1. Hero: every dot is people -->
+  <section class="hero" id="top">
+    <div>
+      <div class="eyebrow">Rwanda · walking time to care</div>
+      <h1>How far is care?</h1>
+      <div class="big-number" id="hero-number">…</div>
+      <p class="lede">people in Rwanda live more than an hour's walk from the nearest health centre or hospital.
+        That's <strong id="hero-share">…</strong> of the population, and most of them live in the east.</p>
+      <p class="muted small">Each dot is about 500 people, placed where they live and coloured by how long they would walk to
+        the nearest public health centre or hospital. Hover over a district for its numbers.</p>
+    </div>
+    <div class="card">
+      <div class="map" id="hero-map"></div>
+      <ul class="legend" id="hero-legend"></ul>
+    </div>
+  </section>
+
+  <!-- 2. Same data, different story -->
+  <section id="views">
+    <div class="eyebrow">Same data, different story</div>
+    <h2>Which districts are worst off? It depends on what you measure</h2>
+    <p>The three maps below use exactly the same travel times. Only the measure changes, and with it, the answer.</p>
+    <div class="controls">
+      <div class="segmented" role="group" aria-label="Measure shown on the map" id="view-toggle">
+        <button type="button" data-view="share" aria-pressed="true">Share of residents</button>
+        <button type="button" data-view="number" aria-pressed="false">Number of people</button>
+        <button type="button" data-view="area" aria-pressed="false">Land area</button>
+      </div>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="map" id="views-map"></div>
+        <ul class="legend" id="views-legend"></ul>
+      </div>
+      <div>
+        <h3 id="views-title"></h3>
+        <p id="views-text"></p>
+        <p class="muted small" id="views-top"></p>
+        <details>
+          <summary>Show all districts as a table</summary>
+          <table class="data" id="views-table"></table>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Ridgeline -->
+  <section id="ridges">
+    <div class="eyebrow">Inside each district</div>
+    <h2>How long residents walk, district by district</h2>
+    <p>Each ridge shows how a district's residents are spread across walking times to the nearest health centre or hospital.
+      The darker part is everyone beyond one hour. Districts are sorted by that share, worst first.</p>
+    <p class="muted small">The curves are smoothed (over about 5 minutes) so the steps of the 1 km grid don't show. Each
+      curve's area is the district's residents, so a bigger dark area means more of its people are far from care.</p>
+    <div class="card"><svg id="ridge-chart" role="img" aria-label="Distribution of walking times to care in each district"></svg></div>
+  </section>
+
+  <!-- 4. Placement animation -->
+  <section id="placement">
+    <div class="eyebrow">Where to build</div>
+    <h2>Fifty new health centres, placed two ways</h2>
+    <p>A computer picks sites one at a time, each time the one that helps most given the sites already chosen. "Helps most"
+      can mean two things, and they don't give the same map:</p>
+    <p><strong style="color: var(--coverage)">Coverage goal:</strong> bring as many people as possible within an hour's walk.
+      <strong style="color: var(--time)">Walking-time goal:</strong> cut the total time everyone spends walking, wherever it is.</p>
+    <div class="controls">
+      <button type="button" class="action primary" id="play">Play</button>
+      <label class="inline">New health centres <input type="range" id="n-sites" min="0" max="50" value="0" step="1"> <strong id="n-label">0</strong></label>
+    </div>
+    <div class="pair">
+      <div class="card">
+        <div class="goal-title"><span class="dot" style="background: var(--coverage)"></span>Coverage goal</div>
+        <div class="stat-row">
+          <div class="stat"><div class="value" id="cov-people">0</div><div class="label">people brought within 1 hour</div></div>
+          <div class="stat"><div class="value" id="cov-avg">…</div><div class="label">average walk (minutes)</div></div>
+        </div>
+        <div class="map" id="cov-map"></div>
+      </div>
+      <div class="card">
+        <div class="goal-title"><span class="dot" style="background: var(--time)"></span>Walking-time goal</div>
+        <div class="stat-row">
+          <div class="stat"><div class="value" id="time-people">0</div><div class="label">people brought within 1 hour</div></div>
+          <div class="stat"><div class="value" id="time-avg">…</div><div class="label">average walk (minutes)</div></div>
+        </div>
+        <div class="map" id="time-map"></div>
+      </div>
+    </div>
+    <ul class="legend">
+      <li><span class="swatch" style="background: var(--far)"></span>Residents still more than 1 hour's walk away</li>
+      <li><span class="dot" style="background: var(--facility); width: 5px; height: 5px"></span>Existing facility</li>
+      <li><span class="dot" style="background: var(--coverage)"></span>New site, coverage goal</li>
+      <li><span class="dot" style="background: var(--time)"></span>New site, walking-time goal</li>
+    </ul>
+    <p class="muted small" id="placement-note"></p>
+  </section>
+
+  <!-- 5. Explorer -->
+  <section id="explorer">
+    <div class="eyebrow">Your turn</div>
+    <h2>Place a health centre and see who it reaches</h2>
+    <p>Click anywhere in Rwanda to add a health centre. Walking times are recalculated in your browser with the same method
+      as the analysis. Click a new centre again to remove it. Or ask for the best next site under either goal.</p>
+    <div class="controls">
+      <label class="inline">Within <select id="ex-threshold"><option value="30">30 minutes</option><option value="60" selected>1 hour</option><option value="120">2 hours</option></select></label>
+      <label class="inline">Facility list <select id="ex-baseline"><option value="official" selected>Official list (2019)</option><option value="osm">Official + OpenStreetMap health centres</option></select></label>
+      <label class="inline">Suggest by <select id="ex-goal"><option value="coverage" selected>coverage goal</option><option value="time">walking-time goal</option></select></label>
+      <button type="button" class="action primary" id="ex-suggest">Suggest best site</button>
+      <button type="button" class="action" id="ex-suggest5">Suggest 5</button>
+      <button type="button" class="action" id="ex-undo">Undo</button>
+      <button type="button" class="action" id="ex-reset">Reset</button>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="map explorer-map" id="ex-map"></div>
+        <ul class="legend" id="ex-legend"></ul>
+      </div>
+      <div>
+        <div class="stat-row">
+          <div class="stat"><div class="value" id="ex-beyond">…</div><div class="label" id="ex-beyond-label">people beyond 1 hour</div><div class="delta" id="ex-beyond-delta"></div></div>
+          <div class="stat"><div class="value" id="ex-avg">…</div><div class="label">average walk (minutes)</div><div class="delta" id="ex-avg-delta"></div></div>
+        </div>
+        <div class="progress" id="ex-progress" aria-live="polite"></div>
+        <h3>New health centres</h3>
+        <ul class="clinic-list" id="ex-list"><li class="muted">None yet. Click the map to add one.</li></ul>
+        <p class="muted small">A new centre is assumed to work like the existing ones and to serve everyone within reach. Land,
+          roads, staff and cost are not modelled: sites are places to look at, not plots to build on.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Hospitals: transport what-if -->
+  <section id="hospitals">
+    <div class="eyebrow">Hospitals</div>
+    <h2>For hospitals, transport matters more than distance</h2>
+    <p>Walking, many Rwandans are more than two hours from a hospital. With a vehicle, almost no one is. Real life is in
+      between. Move the slider to see what happens if a given share of residents can get a vehicle when they need one.</p>
+    <p class="muted small"><strong>This is a what-if, not a measurement:</strong> it assumes vehicle access is spread evenly across
+      the country, and it mixes the two travel-time maps in that proportion.</p>
+    <div class="controls">
+      <label class="inline">Residents who can get a vehicle <input type="range" id="vehicle-share" min="0" max="100" value="0" step="5"> <strong id="vehicle-label">0%</strong></label>
+    </div>
+    <div class="two-col">
+      <div class="card"><svg id="hosp-chart" role="img" aria-label="Share of residents more than two hours from a hospital, by district"></svg></div>
+      <div>
+        <div class="stat"><div class="value big-number" id="hosp-number">…</div><div class="label">people more than 2 hours from a hospital</div></div>
+        <p class="muted" id="hosp-text"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. About -->
+  <section id="about">
+    <h2>How this was made, and what it can't tell you</h2>
+    <p><strong>Method.</strong> Rwanda is divided into about 30,000 cells of 1 km. Each cell has a walking speed from the Malaria
+      Atlas Project's travel friction surface. Travel time to the nearest facility is the fastest route through neighbouring
+      cells (Dijkstra's algorithm), computed from every public health centre and hospital in the WHO/KEMRI facility list. Our
+      times agree closely with the Malaria Atlas Project's own published map (correlation 0.94 for walking, higher away from
+      the border). Population comes from WorldPop 2020.</p>
+    <p><strong>Limitations.</strong> Travel times are modelled, not measured. The facility list dates from around 2019 and covers
+      public facilities only: newer health centres, private clinics and most health posts are missing. That's why the
+      OpenStreetMap option exists. Facilities across the border are not counted. District comparisons are averages and
+      can hide differences within a district.</p>
+    <p><strong>Data:</strong>
+      <a href="https://data.humdata.org/dataset/health-facilities-in-sub-saharan-africa">WHO/KEMRI health facility list</a> ·
+      <a href="https://malariaatlas.org/">Malaria Atlas Project travel friction</a> ·
+      <a href="https://www.worldpop.org/">WorldPop</a> ·
+      <a href="https://www.geoboundaries.org/">geoBoundaries</a> ·
+      <a href="https://data.humdata.org/dataset/hotosm_rwa_health_facilities">OpenStreetMap (HOT export)</a>.
+      Full method, citations and code: <a href="https://github.com/Aadeleye11/rwanda-health-access">github.com/Aadeleye11/rwanda-health-access</a>.</p>
+  </section>
+</main>
+<footer>Built by Ayomide as a health-data portfolio project. Companion to
+  <a href="https://github.com/Aadeleye11/Climate-and-malaria-across-African-regions">a study of climate and malaria in Rwanda</a>.</footer>
+<div class="tooltip" id="tooltip" role="status"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

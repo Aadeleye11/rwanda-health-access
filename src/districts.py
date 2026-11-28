@@ -47,3 +47,14 @@ def weighted_mean(values: np.ndarray, population: np.ndarray, district_ids: np.n
     weighted = sum_by_district(np.where(ok, values, 0.0) * weights, district_ids, n_districts)
     with np.errstate(invalid="ignore", divide="ignore"):
         return weighted / total
+
+
+def weighted_median(values: np.ndarray, population: np.ndarray, district_ids: np.ndarray, district: int) -> float:
+    """Population-weighted median of `values` in one district: half its residents are below, half above."""
+    mask = (district_ids == district) & (population > 0) & np.isfinite(values)
+    v, w = values[mask], population[mask]
+    if w.sum() == 0:
+        return float("nan")
+    order = np.argsort(v)
+    cum = np.cumsum(w[order])
+    return float(v[order][np.searchsorted(cum, cum[-1] / 2)])
