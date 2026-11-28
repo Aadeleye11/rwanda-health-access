@@ -1,0 +1,10 @@
+data/raw/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+*.pyc
+.DS_Store
+
+# Private project brief (kept local)
+CLAUDE.md
