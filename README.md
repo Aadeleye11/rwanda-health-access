@@ -137,6 +137,11 @@ To view the explorer locally: `python -m http.server --directory docs` and open 
 - **Greedy placement guarantee:** Nemhauser GL, Wolsey LA, Fisher ML. An analysis of approximations for maximizing
   submodular set functions—I. *Mathematical Programming* 14, 265–294 (1978).
 
+## Licence
+
+The code is released under the [MIT License](LICENSE). The data keep their own licences, listed above (most are Creative Commons
+Attribution, CC BY; OpenStreetMap data is ODbL): credit the original sources if you reuse them.
+
 ---
 
 Built by Ayomide Adeleye as a health-data portfolio project. Companion to
