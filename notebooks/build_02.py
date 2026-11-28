@@ -206,8 +206,11 @@ the truth:
 - **Worst case (walking):** everyone has to walk the whole way.
 - **Best case (motorised):** everyone has a vehicle the moment they need one, on the fastest roads.
 
-Real access lies somewhere between the two. The 2-hour threshold follows a benchmark for timely access to surgical
-care (Lancet Commission on Global Surgery; TODO: verify the exact wording before citing it).
+Real access lies somewhere between the two. The 2-hour threshold echoes the Lancet Commission on Global Surgery's
+first indicator: the share of the population within 2 hours of a facility that can perform caesarean section,
+laparotomy and treatment of an open fracture, with a target of 80% by 2030 (Meara et al. 2015, *The Lancet*
+386: 569-624). **Our hospital list is not verified to offer those procedures**, so this is a rough proxy inspired by
+that benchmark, not a measurement of the indicator.
 
 **Known error in the hospital list:** Kirinda and Muhororo District Hospitals share identical coordinates (notebook
 01), so one of them is mislocated, and people near the real site may appear farther from a hospital than they are."""),

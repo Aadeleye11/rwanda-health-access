@@ -24,7 +24,7 @@ picks the village (100 people cross the 1-hour line); walking time picks the ham
 
 **Method: greedy placement.** Add one centre at a time, each time at the site with the biggest gain given the centres
 already added. It's simple, fast and transparent. For the coverage goal it's proven to reach at least about 63% of the
-best possible result (Nemhauser, Wolsey & Fisher 1978; TODO: verify the citation details), and usually much more.
+best possible result (Nemhauser, Wolsey & Fisher 1978, *Mathematical Programming* 14: 265-294), and usually much more.
 
 **Compared with two simple rules:**
 - **Random:** N random inhabited cells (100 draws), the "no planning" benchmark.
