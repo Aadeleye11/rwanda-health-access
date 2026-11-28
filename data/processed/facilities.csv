@@ -1,0 +1,573 @@
+name,type,level,ownership,province_code,lat,lon,location_source
+Bugaragara Health Centre,Health Centre,health_centre,Public,East,-1.2907,30.4123,GPS
+Bugarura Health Centre,Health Centre,health_centre,Public,East,-1.7333,30.3378,GPS
+Buhabwa Health Centre,Health Centre,health_centre,Public,East,-1.7446,30.5698,Geonames
+Bukora Health Centre,Health Centre,health_centre,Public,East,-2.3088,30.7865,GPS
+Cyabayaga Health Centre,Health Centre,health_centre,Public,East,-1.395,30.2951,GPS
+Cyarubare Health Centre,Health Centre,health_centre,Public,East,-2.0204,30.6377,GPS
+Cyondo Health Centre,Health Centre,health_centre,Public,East,-1.4406,30.1206,GPS
+Fumbwe Health Post,Health Post,health_post,Public,East,-1.8599,30.286,Geonames
+Gahara Health Centre,Health Centre,health_centre,Public,East,-2.334,30.5043,GPS
+Gahengeri Health Centre,Health Centre,health_centre,Public,East,-1.9707,30.3221,GPS
+Gahini District Hospital,District Hospital,hospital,Public,East,-1.8407,30.4832,GPS
+Gahini Health Centre,Health Centre,health_centre,Public,East,-1.8407,30.4832,GPS
+Gakenke Health Centre,Health Centre,health_centre,Public,East,-1.8016,30.4164,GPS
+Gakurazo Health Centre,Health Centre,health_centre,Public,East,-2.1853,30.0254,GPS
+Gasange Health Centre,Health Centre,health_centre,Public,East,-1.8093,30.2971,GPS
+Gashongora Health Centre,Health Centre,health_centre,Public,East,-2.3178,30.5507,GPS
+Gashora Health Centre,Health Centre,health_centre,Public,East,-2.2055,30.245,GPS
+Gatebe Health Post,Health Post,health_post,Public,East,-1.2836,30.5122,Geonames
+Gatseta Health Post,Health Post,health_post,Public,East,-2.0757,30.5529,Geonames
+Gatsibo Health Centre,Health Centre,health_centre,Public,East,-1.5826,30.2391,GPS
+Gihinga Health Centre,Health Centre,health_centre,Public,East,-2.2706,30.0076,GPS
+Gitoki Health Centre,Health Centre,health_centre,Public,East,-1.6426,30.3225,GPS
+Gituku Health Centre,Health Centre,health_centre,Public,East,-2.1354,30.6396,GPS
+Gituza Health Centre,Health Centre,health_centre,Public,East,-1.6192,30.2919,GPS
+Humure Health Centre,Health Centre,health_centre,Public,East,-1.6829,30.3065,GPS
+Hunga Health Post,Health Post,health_post,Public,East,-1.5089,30.1536,Geonames
+Jarama Health Centre,Health Centre,health_centre,Public,East,-2.28,30.3812,GPS
+Juru Health Centre,Health Centre,health_centre,Public,East,-2.1154,30.2328,GPS
+Kabarondo (Kayonza) Health Centre,Health Centre,health_centre,Public,East,-2.0103,30.5577,GPS
+Kabarore Health Centre,Health Centre,health_centre,Public,East,-1.6242,30.3887,GPS
+Kabuga (Karama Nyagatare) Health Centre,Health Centre,health_centre,Public,East,-1.3551,30.1984,GPS
+Kabuye (kirehe) Health Centre,Health Centre,health_centre,Public,East,-2.0876,30.778,GPS
+Kageyo (Gatsibo) Health Centre,Health Centre,health_centre,Public,East,-1.6796,30.2709,GPS
+Kageyo I (Kayonza Gahini) Health Centre,Health Centre,health_centre,Public,East,-1.8394,30.6539,GPS
+Kagitumba Health Centre,Health Centre,health_centre,Public,East,-1.0768,30.4494,GPS
+Kamabuye Health Centre,Health Centre,health_centre,Public,East,-2.3719,30.1302,GPS
+Karama (kayonza) Health Centre,Health Centre,health_centre,Public,East,-2.0516,30.6017,GPS
+Karangazi Health Centre,Health Centre,health_centre,Public,East,-1.3883,30.3885,GPS
+Karenge Health Centre,Health Centre,health_centre,Public,East,-2.0818,30.3096,GPS
+Katabagemu Health Centre,Health Centre,health_centre,Public,East,-1.4742,30.2769,GPS
+Kibondo Health Centre,Health Centre,health_centre,Public,East,-1.5639,30.3191,GPS
+Kibungo Health Centre,Health Centre,health_centre,Public,East,-2.1626,30.5437,GPS
+Kibungo Referral Hospital,Referral Hospital,hospital,Public,East,-2.1659,30.5394,GPS
+Kigarama Health Centre,Health Centre,health_centre,Public,East,-2.3177,30.6893,Geonames
+Kirehe District Hospital,District Hospital,hospital,Public,East,-2.2674,30.6536,GPS
+Kirehe Health Centre,Health Centre,health_centre,Public,East,-2.2666,30.6536,GPS
+Kirwa Health Centre,Health Centre,health_centre,Public,East,-2.0777,30.4672,GPS
+Kiziguro (gatsibo) Health Centre,Health Centre,health_centre,Public,East,-1.7662,30.3848,GPS
+Kiziguro District Hospital,District Hospital,hospital,Public,East,-1.7666,30.3848,GPS
+Mahama Health Centre,Health Centre,health_centre,Public,East,-2.2653,30.657,Geonames
+Mareba Health Centre,Health Centre,health_centre,Public,East,-2.2478,30.0702,GPS
+Matimba Health Centre,Health Centre,health_centre,Public,East,-1.1262,30.4261,GPS
+Mayange (Bugesera) Health Centre,Health Centre,health_centre,Public,East,-2.2067,30.1446,GPS
+Mayange (Gatsibo) Health Post,Health Post,health_post,Public,East,-1.5485,30.2186,Geonames
+Mbogo Health Post,Health Post,health_post,Public,East,-1.7431,30.4365,Geonames
+Mimuri Health Centre,Health Centre,health_centre,Public,East,-1.4478,30.2521,GPS
+Muhambo Health Centre,Health Centre,health_centre,Public,East,-1.442,30.1646,GPS
+Muhura Health Centre,Health Centre,health_centre,Public,East,-1.7587,30.292,GPS
+Muhurire Health Post,Health Post,health_post,Public,East,-2.0981,30.5454,Geonames
+Mukarange Health Centre,Health Centre,health_centre,Public,East,-1.9076,30.506,GPS
+Mulindi (kirehe) Health Centre,Health Centre,health_centre,Public,East,-2.103,30.6922,GPS
+Munyaga Health Centre,Health Centre,health_centre,Public,East,-2.0275,30.4661,GPS
+Murambi (rwamagana) Health Centre,Health Centre,health_centre,Public,East,-1.8755,30.4557,GPS
+Murehe Health Post,Health Post,health_post,Public,East,-2.0079,30.2802,Geonames
+Musaza Health Centre,Health Centre,health_centre,Public,East,-2.331,30.6285,GPS
+Musenyi (Nyagatare) Fosacom Community-owned health facility,Health Post,health_post,CBO,East,-1.4582,30.6982,Geonames
+Musha (rwamagana) Health Centre,Health Centre,health_centre,Public,East,-1.931,30.3321,GPS
+Mushikiri Health Centre,Health Centre,health_centre,Public,East,-2.1907,30.674,GPS
+Mutenderi Health Centre,Health Centre,health_centre,Public,East,-2.2731,30.4889,GPS
+Muyumbu Health Centre,Health Centre,health_centre,Public,East,-1.9742,30.2573,GPS
+Mwogo Health Centre,Health Centre,health_centre,Public,East,-2.084,30.1567,GPS
+Nasho Health Centre,Health Centre,health_centre,Public,East,-2.1304,30.8517,GPS
+Ndama (Nyagatare) Health Centre,Health Centre,health_centre,Public,East,-1.4128,30.4696,GPS
+Ndego Health Centre,Health Centre,health_centre,Public,East,-2.0141,30.7023,GPS
+Ngarama District Hospital,District Hospital,hospital,Public,East,-1.546,30.2429,GPS
+Ngarama Health Centre,Health Centre,health_centre,Public,East,-1.546,30.2598,GPS
+Ngeruka Health Centre,Health Centre,health_centre,Public,East,-2.334,30.1026,GPS
+Ntarama Health Centre,Health Centre,health_centre,Public,East,-2.1086,30.0654,GPS
+Ntaruka (nasho Kirehe) Health Centre,Health Centre,health_centre,Public,East,-2.1443,30.6907,GPS
+Ntoma Health Centre,Health Centre,health_centre,Public,East,-1.1368,30.3899,GPS
+Nyabisindu Health Post,Health Post,health_post,Public,East,-1.8286,30.3867,Geonames
+Nyabitare (kirehe) Health Centre,Health Centre,health_centre,Public,East,-2.2134,30.7951,GPS
+Nyagahanga Health Centre,Health Centre,health_centre,Public,East,-1.6096,30.2205,GPS
+Nyagahita Health Centre,Health Centre,health_centre,Public,East,-1.486,30.2028,GPS
+Nyagasambu Health Centre,Health Centre,health_centre,Public,East,-1.8819,30.2872,GPS
+Nyagasozi Health Post,Health Post,health_post,Public,East,-2.1639,30.4646,Geonames
+Nyagatare District Hospital,District Hospital,hospital,Public,East,-1.2981,30.3262,GPS
+Nyagatare Health Centre,Health Centre,health_centre,Public,East,-1.2962,30.3248,GPS
+Nyagihanga Health Centre,Health Centre,health_centre,Public,East,-1.5353,30.1792,GPS
+Nyakabungo Health Centre,Health Centre,health_centre,Public,East,-1.8391,30.5809,GPS
+Nyakaliro Health Centre,Health Centre,health_centre,Public,East,-2.0361,30.2541,GPS
+Nyakigando (Nyagatare) Health Centre,Health Centre,health_centre,Public,East,-1.4384,30.3432,GPS
+Nyamata District Hospital,District Hospital,hospital,Public,East,-2.1384,30.0799,GPS
+Nyamata Health Centre,Health Centre,health_centre,Public,East,-2.1469,30.0912,GPS
+Nyamirama Health Centre,Health Centre,health_centre,Public,East,-1.9516,30.5192,GPS
+Nyange Health Centre,Health Centre,health_centre,Public,East,-2.1107,30.3729,GPS
+Nyarubuye (kirehe) Health Centre,Health Centre,health_centre,Public,East,-2.1736,30.7583,GPS
+Nyarugenge Health Centre,Health Centre,health_centre,Public,East,-2.2996,30.0204,Geonames
+Nyarurema Health Centre,Health Centre,health_centre,Public,East,-1.4051,30.1651,GPS
+Nyendo (Nyagatare) Health Post,Health Post,health_post,Public,East,-1.2128,30.2983,Geonames
+Nzangwa Health Centre,Health Centre,health_centre,Public,East,-2.3394,30.2652,GPS
+Nzige Health Centre,Health Centre,health_centre,Public,East,-2.0262,30.3371,GPS
+Remera Health Centre,Health Centre,health_centre,Public,East,-2.081,30.556,GPS
+Rilima Health Centre,Health Centre,health_centre,Public,East,-2.1579,30.2299,GPS
+Rubona (ngoma) Health Post,Health Post,health_post,Public,East,-2.1817,30.3315,Geonames
+Rubona (rwamagana) Health Centre,Health Centre,health_centre,Public,East,-2.0386,30.3967,GPS
+Rugarama (gatsibo) Health Centre,Health Centre,health_centre,Public,East,-1.7004,30.4106,GPS
+Ruhuha Health Centre,Health Centre,health_centre,Public,East,-2.3102,30.0546,GPS
+Ruhunda Health Centre,Health Centre,health_centre,Public,East,-1.9005,30.4125,GPS
+Rukara Health Centre,Health Centre,health_centre,Public,East,-1.6969,30.503,GPS
+Rukira Health Centre,Health Centre,health_centre,Public,East,-2.1997,30.5881,GPS
+Rukoma Sake Health Centre,Health Centre,health_centre,Public,East,-2.2165,30.3854,GPS
+Rukomo Health Centre,Health Centre,health_centre,Public,East,-1.3789,30.2509,GPS
+Rukumberi Health Centre,Health Centre,health_centre,Public,East,-2.175,30.3265,GPS
+Ruramira Health Centre,Health Centre,health_centre,Public,East,-1.9815,30.5041,GPS
+Rurenge Health Centre,Health Centre,health_centre,Public,East,-1.3323,30.2771,GPS
+Rusumo Health Centre,Health Centre,health_centre,Public,East,-2.2834,30.756,GPS
+Rutare (kayonza) Health Centre,Health Centre,health_centre,Public,East,-1.9254,30.5554,GPS
+Rwamagana Health Centre,Health Centre,health_centre,Public,East,-1.9507,30.4326,GPS
+Rwamagana Provincial Hospital,Provincial Hospital,hospital,Public,East,-1.9503,30.4331,GPS
+Rwantonde Health Centre,Health Centre,health_centre,Public,East,-2.3579,30.5656,Geonames
+Rwembogo Health Centre,Health Centre,health_centre,Public,East,-1.6072,30.5025,GPS
+Rwempasha Health Centre,Health Centre,health_centre,Public,East,-1.2208,30.3031,GPS
+Rwimitereri Health Centre,Health Centre,health_centre,Public,East,-1.8161,30.3455,GPS
+Rwinkwavu District Hospital,District Hospital,hospital,Public,East,-1.964,30.6141,GPS
+Rwinkwavu Health Centre,Health Centre,health_centre,Public,East,-1.964,30.6149,GPS
+Ryamanyoni Health Centre,Health Centre,health_centre,Public,East,-1.7184,30.4837,GPS
+Sangaza Health Centre,Health Centre,health_centre,Public,East,-2.1863,30.3994,GPS
+Tabagwe Health Centre,Health Centre,health_centre,Public,East,-1.2872,30.2107,GPS
+Zaza Health Centre,Health Centre,health_centre,Public,East,-2.1557,30.4338,GPS
+Avega Kigali Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9585,30.1068,GPS
+Bethsaida Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9768,30.1145,GPS
+Biryogo Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9669,30.06,GPS
+Bumbogo (ex-Gikomero I) Health Centre,Health Centre,health_centre,Public,Kigali City,-1.8871,30.2187,GPS
+Busanza Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9801,30.1496,GPS
+Butamwa Health Centre,Health Centre,health_centre,Public,Kigali City,-2.0255,30.0237,GPS
+Caraes Ndera National Referral Hospital,National Referral Hospital,hospital,Public,Kigali City,-1.9547,30.169,GPS
+CHK/CHUK National Referral Hospital,National Referral Hospital,hospital,Public,Kigali City,-1.9565,30.0604,GPS
+Cor Unum Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9454,30.0483,GPS
+Gahanga Health Centre,Health Centre,health_centre,Public,Kigali City,-2.027,30.1043,GPS
+Gatenga Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9801,30.0918,GPS
+Gihogwe Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9058,30.0462,GPS
+Gikomero II Health Centre,Health Centre,health_centre,Public,Kigali City,-1.8598,30.1538,GPS
+Gikondo Health Centre,Health Centre,health_centre,Public,Kigali City,-1.97,30.0784,GPS
+Gitega (Nyarugenge) Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9577,30.0599,GPS
+Jali Health Centre,Health Centre,health_centre,Public,Kigali City,-1.89,30.0191,GPS
+Kabuga (Kicukiro) Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9949,30.2243,GPS
+Kabusunzu Health Centre,Health Centre,health_centre,Public,Kigali City,-1.963,30.0519,GPS
+Kabuye Health Centre,Health Centre,health_centre,Public,Kigali City,-1.8898,30.0635,GPS
+Kacyiru District Hospital,District Hospital,hospital,Public,Kigali City,-1.9331,30.0752,GPS
+Kagugu Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9129,30.0863,GPS
+Kairos Health Centre,Health Centre,health_centre,Public,Kigali City,-2.0062,30.1429,Combination
+Kanyinya Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9183,30.0043,Geonames
+Kayanga Health Centre,Health Centre,health_centre,Public,Kigali City,-1.842,30.1905,GPS
+Kibagabaga District Hospital,District Hospital,hospital,Public,Kigali City,-1.9308,30.112,GPS
+Kicukiro Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9767,30.1145,GPS
+Kimironko Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9514,30.1261,GPS
+King Faisal National Referral Hospital,National Referral Hospital,hospital,Public,Kigali City,-1.9439,30.0951,GPS
+Kinyinya Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9185,30.112,GPS
+Masaka District Hospital,District Hospital,hospital,Public,Kigali City,-1.9956,30.1913,GPS
+Masaka Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9956,30.1913,GPS
+Muhima District Hospital,District Hospital,hospital,Public,Kigali City,-1.9367,30.0585,GPS
+Muhima Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9367,30.0586,GPS
+Mwendo (nyarugenge) Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9821,30.0163,GPS
+Nduba Health Centre,Health Centre,health_centre,Public,Kigali City,-1.8585,30.1168,GPS
+Nyacyonga Health Centre,Health Centre,health_centre,Public,Kigali City,-1.868,30.0842,GPS
+Nyarugunga Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9755,30.1691,GPS
+Nyarurenzi Health Centre,Health Centre,health_centre,Public,Kigali City,-1.9411,30.0509,Geonames
+Rubungo Health Centre,Health Centre,health_centre,Public,Kigali City,-1.946,30.1738,GPS
+Rugarama (Nyarugenge) Health Centre,Health Centre,health_centre,Public,Kigali City,-1.992,30.0434,GPS
+Bisate Health Centre,Health Centre,health_centre,Public,North,-1.4558,29.5252,GPS
+Bubangu Health Centre,Health Centre,health_centre,Public,North,-1.823,30.0234,Geonames
+Bungwe (Burera) Health Centre,Health Centre,health_centre,Public,North,-1.5031,29.973,GPS
+Burega Health Centre,Health Centre,health_centre,Public,North,-1.7248,30.0347,Geonames
+Busengo Health Centre,Health Centre,health_centre,Public,North,-1.6246,29.7012,GPS
+Bushara Health Centre,Health Centre,health_centre,Public,North,-1.528,30.0812,GPS
+Bushoka Health Centre,Health Centre,health_centre,Public,North,-1.5967,29.7361,GPS
+Busogo Health Centre,Health Centre,health_centre,Public,North,-1.5544,29.5402,GPS
+Butaro District Hospital,District Hospital,hospital,Public,North,-1.4089,29.8366,GPS
+Butaro Health Centre,Health Centre,health_centre,Public,North,-1.4089,29.8364,GPS
+Buyoga Health Centre,Health Centre,health_centre,Public,North,-1.6941,30.0127,GPS
+Bwisige Health Centre,Health Centre,health_centre,Public,North,-1.5796,30.1543,GPS
+Byumba District Hospital,District Hospital,hospital,Public,North,-1.5893,30.0551,GPS
+Byumba Health Centre,Health Centre,health_centre,Public,North,-1.5887,30.0558,GPS
+Coko (Ruli) Health Centre,Health Centre,health_centre,Public,North,-1.7647,29.8226,GPS
+Cyabingo Health Centre,Health Centre,health_centre,Public,North,-1.5854,29.6882,GPS
+Cyanika (Burera) Health Centre,Health Centre,health_centre,Public,North,-1.3816,29.7285,GPS
+Cyumba Health Centre,Health Centre,health_centre,Public,North,-1.504,30.0108,Geonames
+Gahunga Health Centre,Health Centre,health_centre,Public,North,-1.4502,29.7002,GPS
+Gasakuza Health Post,Health Post,health_post,Public,North,-1.5122,29.7037,GPS
+Gashaki Health Centre,Health Centre,health_centre,Public,North,-1.5403,29.7504,GPS
+Gasiza (musanze) Health Centre,Health Centre,health_centre,Public,North,-1.4517,29.6527,GPS
+Gataraga (Musanze) Health Centre,Health Centre,health_centre,Public,North,-1.5349,29.5577,GPS
+Gatebe Health Centre,Health Centre,health_centre,Public,North,-1.5109,29.9299,Google Earth
+Gatonde Health Centre,Health Centre,health_centre,Public,North,-1.6587,29.6649,GPS
+Gisiza Health Centre,Health Centre,health_centre,Public,North,-1.6089,30.1244,GPS
+Gitare Health Centre,Health Centre,health_centre,Public,North,-1.3906,29.7665,GPS
+Giti Health Centre,Health Centre,health_centre,Public,North,-1.788,30.2223,GPS
+Janja Health Centre,Health Centre,health_centre,Public,North,-1.6823,29.6748,GPS
+Kabere Health Centre,Health Centre,health_centre,Public,North,-1.5553,29.5945,GPS
+Kajevuba Health Centre,Health Centre,health_centre,Public,North,-1.8089,30.1262,GPS
+Kamubuga Health Centre,Health Centre,health_centre,Public,North,-1.5892,29.7942,GPS
+Karambo (gakenke) Health Centre,Health Centre,health_centre,Public,North,-1.6303,29.8402,GPS
+Karwasa Health Centre,Health Centre,health_centre,Public,North,-1.4896,29.6762,GPS
+Kidomo Health Post,Health Post,health_post,Public,North,-1.5781,29.8163,GPS
+Kigogo Health Centre,Health Centre,health_centre,Public,North,-1.5933,30.0097,GPS
+Kimonyi Health Centre,Health Centre,health_centre,Public,North,-1.5123,29.5988,Google Earth
+Kinigi Health Centre,Health Centre,health_centre,Public,North,-1.449,29.5824,GPS
+Kinihira (Rulindo) Health Centre,Health Centre,health_centre,Public,North,-1.661,29.9885,GPS
+Kinihira Provincial Hospital,Provincial Hospital,hospital,Public,North,-1.6619,29.9886,GPS
+Kinini Health Centre,Health Centre,health_centre,Public,North,-1.7726,29.9327,GPS
+Kinoni Health Centre,Health Centre,health_centre,Public,North,-1.4376,29.7279,GPS
+Kinyababa Health Centre,Health Centre,health_centre,Public,North,-1.368,29.8126,GPS
+Kirambo (burera) Health Centre,Health Centre,health_centre,Public,North,-1.4932,29.8336,GPS
+Kisaro Health Centre,Health Centre,health_centre,Public,North,-1.6199,30.0276,GPS
+Kivuye Health Centre,Health Centre,health_centre,Public,North,-1.4921,29.9313,GPS
+Kiyanza Health Centre,Health Centre,health_centre,Public,North,-1.7602,30.0661,GPS
+Manyagiro Health Centre,Health Centre,health_centre,Public,North,-1.5185,30.0015,GPS
+Marembo Health Centre,Health Centre,health_centre,Public,North,-1.6205,29.9093,GPS
+Mariba Health Post,Health Post,health_post,Public,North,-1.4916,29.7976,GPS
+Masoro Health Centre,Health Centre,health_centre,Public,North,-1.8208,30.0602,GPS
+Mataba Health Centre,Health Centre,health_centre,Public,North,-1.7198,29.7436,GPS
+Minazi Health Centre,Health Centre,health_centre,Public,North,-1.7608,29.7703,Google Earth
+Miyove Health Centre,Health Centre,health_centre,Public,North,-1.616,29.9791,GPS
+Mucaca Health Centre,Health Centre,health_centre,Public,North,-1.389,29.67,GPS
+Mugunga Health Post,Health Post,health_post,Public,North,-1.6972,29.6482,GPS
+Muhondo (gakenke) Health Centre,Health Centre,health_centre,Public,North,-1.8,29.8954,GPS
+Muhondo (kageyo) Health Centre,Health Centre,health_centre,Public,North,-1.628,30.0857,GPS
+Muhoza (Ruhengeri) Health Centre,Health Centre,health_centre,Public,North,-1.5,29.6366,GPS
+Mukarange (Gicumbi) Health Centre,Health Centre,health_centre,Public,North,-1.5276,30.076,Google Earth
+Muko Health Centre,Health Centre,health_centre,Public,North,-1.697,30.2282,GPS
+Mukono Health Centre,Health Centre,health_centre,Public,North,-1.5636,30.1084,GPS
+Mulindi (gicumbi) Health Centre,Health Centre,health_centre,Public,North,-1.478,30.0428,GPS
+Munyinya Health Centre,Health Centre,health_centre,Public,North,-1.6446,30.1354,GPS
+Murambi Health Centre,Health Centre,health_centre,Public,North,-1.7927,30.044,GPS
+Murandi Health Centre,Health Centre,health_centre,Public,North,-1.547,29.7293,GPS
+Musanze Health Centre,Health Centre,health_centre,Public,North,-1.4956,29.6221,Geonames
+Musenyi (gicumbi) Health Centre,Health Centre,health_centre,Public,North,-1.705,30.0989,GPS
+Mushongi Health Centre,Health Centre,health_centre,Public,North,-1.649,29.913,Geonames
+Muyanza Health Centre,Health Centre,health_centre,Public,North,-1.6984,30.0286,GPS
+Muyongwe Health Centre,Health Centre,health_centre,Public,North,-1.7202,29.878,Google Earth
+Ndongozi Health Centre,Health Centre,health_centre,Public,North,-1.5456,29.8425,GPS
+Nemba District Hospital,District Hospital,hospital,Public,North,-1.6377,29.7867,GPS
+Nemba Health Centre,Health Centre,health_centre,Public,North,-1.638,29.7865,GPS
+Nganzo Health Centre,Health Centre,health_centre,Public,North,-1.664,29.79,Other
+Ntaruka (kinoni Burera) Health Centre,Health Centre,health_centre,Public,North,-1.476,29.7479,GPS
+Nyakinama Health Centre,Health Centre,health_centre,Public,North,-1.5798,29.6349,GPS
+Nyamugali Health Centre,Health Centre,health_centre,Public,North,-1.6039,29.8829,GPS
+Nyange (ruli) Health Centre,Health Centre,health_centre,Public,North,-1.8011,29.7907,GPS
+Nyarubuye (musanze) Health Post,Health Post,health_post,Public,North,-1.4854,29.5654,GPS
+Nyundo (gakenke) Health Centre,Health Centre,health_centre,Public,North,-1.6039,29.6585,GPS
+Remera-mbogo Health Centre,Health Centre,health_centre,Public,North,-1.786,30.0029,GPS
+Rubaya (gicumbi) Health Centre,Health Centre,health_centre,Public,North,-1.4639,29.9968,GPS
+Rugarama Health Centre,Health Centre,health_centre,Public,North,-1.407,29.7364,Google Earth
+Ruhenda Health Centre,Health Centre,health_centre,Public,North,-1.554,30.0447,GPS
+Ruhengeri Referral Hospital,Referral Hospital,hospital,Public,North,-1.5058,29.6367,GPS
+Ruhinga Health Post,Health Post,health_post,Public,North,-1.6322,29.7544,GPS
+Ruhombo Health Centre,Health Centre,health_centre,Public,North,-1.51,29.774,GPS
+Ruhunde Health Centre,Health Centre,health_centre,Public,North,-1.5733,29.9416,GPS
+Rukozo Health Centre,Health Centre,health_centre,Public,North,-1.6236,29.948,GPS
+Rukura Health Centre,Health Centre,health_centre,Public,North,-1.696,29.8292,GPS
+Ruli District Hospital,District Hospital,hospital,Public,North,-1.8296,29.8494,GPS
+Ruli Health Centre,Health Centre,health_centre,Public,North,-1.7128,29.8614,GPS
+Rulindo Health Centre,Health Centre,health_centre,Public,North,-1.7253,29.9307,GPS
+Rusasa Health Centre,Health Centre,health_centre,Public,North,-1.4511,29.8704,GPS
+Rushaki Health Centre,Health Centre,health_centre,Public,North,-1.455,30.0914,GPS
+Rushashi Health Centre,Health Centre,health_centre,Public,North,-1.7259,29.8581,GPS
+Rusoro Health Centre,Health Centre,health_centre,Public,North,-1.7123,29.6795,GPS
+Rutake Health Centre,Health Centre,health_centre,Public,North,-1.673,29.7234,GPS
+Rutare (gicumbi) Health Centre,Health Centre,health_centre,Public,North,-1.7307,30.1771,GPS
+Rutenderi Health Centre,Health Centre,health_centre,Public,North,-1.6665,29.852,GPS
+Rutonde Health Centre,Health Centre,health_centre,Public,North,-1.8984,29.9672,GPS
+Rutonde Secondary Health Post,Secondary Health Post,health_post,Public,North,-1.8948,29.9717,Geonames
+Rutongo District Hospital,District Hospital,hospital,Public,North,-1.8148,30.0598,GPS
+Ruvune Health Centre,Health Centre,health_centre,Public,North,-1.7284,30.179,Geonames
+Rwahi Health Centre,Health Centre,health_centre,Public,North,-1.8602,29.9224,GPS
+Rwankuba Health Centre,Health Centre,health_centre,Public,North,-1.7587,29.8639,GPS
+Rwaza Health Centre,Health Centre,health_centre,Public,North,-1.545,29.693,GPS
+Rwerere Health Centre,Health Centre,health_centre,Public,North,-1.5014,29.8695,GPS
+Rwesero Health Centre,Health Centre,health_centre,Public,North,-1.7993,30.1766,GPS
+Sereri Health Post,Health Post,health_post,Public,North,-1.5853,29.7542,GPS
+Shingiro Health Centre,Health Centre,health_centre,Public,North,-1.5,29.5525,GPS
+Shyorongi Health Centre,Health Centre,health_centre,Public,North,-1.8661,29.9806,GPS
+Shyorongi Secondary Health Post,Secondary Health Post,health_post,Public,North,-1.8544,29.9624,Geonames
+Tanda Health Centre,Health Centre,health_centre,Public,North,-1.7998,30.2621,GPS
+Tare Health Centre,Health Centre,health_centre,Public,North,-1.6646,29.8881,GPS
+Tumba Health Centre,Health Centre,health_centre,Public,North,-1.7024,29.9444,GPS
+Agahabwa Health Centre,Health Centre,health_centre,Public,South,-2.7517,29.7385,Other
+Bugarama Health Post,Health Post,health_post,Public,South,-2.4535,29.49,GPS
+Bukomeye (Mukura) Fosacom Community-owned health facility,Health Post,health_post,CBO,South,-2.6603,29.7469,Geonames
+Buramba Health Centre,Health Centre,health_centre,Public,South,-1.966,29.7162,GPS
+Buruhukiro Health Centre,Health Centre,health_centre,Public,South,-2.4509,29.362,GPS
+Busoro Health Centre,Health Centre,health_centre,Public,South,-2.2896,29.9305,GPS
+Busoro-Gishamvu Health Centre,Health Centre,health_centre,Public,South,-2.6654,29.693,GPS
+Butare (CUSP) Health Centre,Health Centre,health_centre,Public,South,-2.6082,29.7405,GPS
+Butare CHU National Referral Hospital,National Referral Hospital,hospital,Public,South,-2.612,29.7352,GPS
+Byimana Health Centre,Health Centre,health_centre,Public,South,-2.156,29.7434,GPS
+Coko Health Centre,Health Centre,health_centre,Public,South,-2.7161,29.5802,GPS
+Cyahinda Health Centre,Health Centre,health_centre,Public,South,-2.7408,29.6091,GPS
+Cyanika (Nyamagabe) Health Centre,Health Centre,health_centre,Public,South,-2.4406,29.6032,GPS
+Cyaratsi Health Centre,Health Centre,health_centre,Public,South,-2.3858,29.7144,GPS
+Cyeru Health Centre,Health Centre,health_centre,Public,South,-2.1873,29.9695,GPS
+Gahombo Health Centre,Health Centre,health_centre,Public,South,-2.2933,29.8225,GPS
+Gakoma District Hospital,District Hospital,hospital,Public,South,-2.3497,29.9177,GPS
+Gakoma Health Centre,Health Centre,health_centre,Public,South,-2.3497,29.9177,GPS
+Gasagara (ex-birehe) Health Centre,Health Centre,health_centre,Public,South,-1.7365,29.6897,GPS
+Gasovu Health Centre,Health Centre,health_centre,Public,South,-1.912,29.7943,GPS
+Gatagara (Nyanza) Health Centre,Health Centre,health_centre,Public,South,-2.2963,29.7472,GPS
+Gihara Health Centre,Health Centre,health_centre,Public,South,-1.944,29.9615,GPS
+Gikomero (Kabgayi) Health Centre,Health Centre,health_centre,Public,South,-2.0501,29.6711,Geonames
+Gikonko (Gisagara) Health Centre,Health Centre,health_centre,Public,South,-2.484,29.8552,GPS
+Gikore Health Centre,Health Centre,health_centre,Public,South,-2.7328,29.7941,GPS
+Gisagara Health Centre,Health Centre,health_centre,Public,South,-2.599,29.8379,GPS
+Gishubi Health Centre,Health Centre,health_centre,Public,South,-2.5856,29.8734,GPS
+Gishweru Health Centre,Health Centre,health_centre,Public,South,-2.1258,29.6557,GPS
+Gitarama Health Centre,Health Centre,health_centre,Public,South,-2.075,29.7813,GPS
+Gitega (Kibangu) Health Centre,Health Centre,health_centre,Public,South,-1.8489,29.6918,GPS
+Gitovu (Kinazi) Fosacom Community-owned health facility,Health Post,health_post,CBO,South,-2.4138,29.8186,Geonames
+Gitwe District Hospital,District Hospital,hospital,Public,South,-2.247,29.6893,GPS
+Gitwe Health Centre,Health Centre,health_centre,Public,South,-2.241,29.69,GPS
+Hanika I (Nyanza) Health Centre,Health Centre,health_centre,Public,South,-2.3425,29.7576,GPS
+Jenda (Nyamagabe) Health Centre,Health Centre,health_centre,Public,South,-2.2859,29.5732,GPS
+Kabgayi District Hospital,District Hospital,hospital,Public,South,-2.1045,29.7506,GPS
+Kabgayi Health Centre,Health Centre,health_centre,Public,South,-2.1018,29.7525,GPS
+Kabilizi Health Centre,Health Centre,health_centre,Public,South,-2.641,29.6234,GPS
+Kabuga (Ntamba Kamonyi) Health Centre,Health Centre,health_centre,Public,South,-1.8849,29.9378,GPS
+Kabuga (Rugango) Health Post,Health Post,health_post,Public,South,-2.2128,29.927,Geonames
+Kabutare District Hospital,District Hospital,hospital,Public,South,-2.6073,29.7473,GPS
+Kaduha District Hospital,District Hospital,hospital,Public,South,-2.3333,29.5262,GPS
+Kaduha Health Centre,Health Centre,health_centre,Public,South,-2.333,29.5249,GPS
+Kamonyi (gacurabwenge) Health Centre,Health Centre,health_centre,Public,South,-2.0044,29.9056,GPS
+Kansi Health Centre,Health Centre,health_centre,Public,South,-2.7012,29.7508,GPS
+Karama (huye) Health Centre,Health Centre,health_centre,Public,South,-2.6121,29.6437,GPS
+Karambi (ruhango) Health Centre,Health Centre,health_centre,Public,South,-2.2255,29.6506,GPS
+Karangara Health Centre,Health Centre,health_centre,Public,South,-1.8973,29.8998,GPS
+Kayenzi Health Centre,Health Centre,health_centre,Public,South,-1.9096,29.8548,GPS
+Kibayi Health Centre,Health Centre,health_centre,Public,South,-2.732,29.8593,GPS
+Kibeho Health Centre,Health Centre,health_centre,Public,South,-2.646,29.5532,GPS
+Kibilizi (gisagara) Health Centre,Health Centre,health_centre,Public,South,-2.6491,29.783,GPS
+Kibilizi (nyanza) Health Centre,Health Centre,health_centre,Public,South,-2.3857,29.8948,GPS
+Kibilizi District Hospital,District Hospital,hospital,Public,South,-2.6486,29.7834,GPS
+Kibirizi (Nyamagabe) Health Centre,Health Centre,health_centre,Public,South,-2.4349,29.56,GPS
+Kibumbwe Health Centre,Health Centre,health_centre,Public,South,-2.4013,29.4497,GPS
+Kigembe Health Centre,Health Centre,health_centre,Public,South,-2.78,29.7371,GPS
+Kigeme District Hospital,District Hospital,hospital,Public,South,-2.4793,29.5258,GPS
+Kigeme Health Centre,Health Centre,health_centre,Public,South,-2.4799,29.5257,GPS
+Kigese Health Centre,Health Centre,health_centre,Public,South,-2.0146,29.9728,GPS
+Kigoma Health Centre,Health Centre,health_centre,Public,South,-2.2618,29.7927,GPS
+Kinazi Health Centre,Health Centre,health_centre,Public,South,-2.1926,29.9046,GPS
+Kinyamakara Health Centre,Health Centre,health_centre,Public,South,-2.4728,29.6485,GPS
+Kirambi Health Centre,Health Centre,health_centre,Public,South,-2.4124,29.6615,GPS
+Kirarambogo Health Centre,Health Centre,health_centre,Public,South,-2.6206,29.8999,GPS
+Kitabi Health Centre,Health Centre,health_centre,Public,South,-2.5211,29.4275,GPS
+Kivu Health Centre,Health Centre,health_centre,Public,South,-2.6159,29.4598,GPS
+Kivumu (muhanga) Health Centre,Health Centre,health_centre,Public,South,-2.0477,29.8044,GPS
+Kizibere Health Centre,Health Centre,health_centre,Public,South,-2.172,29.8186,GPS
+Maraba (huye) Health Centre,Health Centre,health_centre,Public,South,-2.5229,29.6351,GPS
+Maraba (nyaruguru) Health Centre,Health Centre,health_centre,Public,South,-2.7374,29.6456,GPS
+Mata Health Centre,Health Centre,health_centre,Public,South,-2.0405,29.7415,Geonames
+Matyazo Health Centre,Health Centre,health_centre,Public,South,-2.5975,29.7204,GPS
+Mbazi Health Centre,Health Centre,health_centre,Public,South,-2.551,29.7459,GPS
+Mbuga Health Centre,Health Centre,health_centre,Public,South,-2.497,29.4807,GPS
+Mbuye Health Centre,Health Centre,health_centre,Public,South,-2.1312,29.8479,GPS
+Mucubira Health Centre,Health Centre,health_centre,Public,South,-2.2956,29.6425,GPS
+Mugano Health Centre,Health Centre,health_centre,Public,South,-2.2644,29.5085,GPS
+Muganza Health Centre,Health Centre,health_centre,Public,South,-2.6881,29.4942,GPS
+Mugina Health Centre,Health Centre,health_centre,Public,South,-2.108,29.9465,GPS
+Mugombwa Health Centre,Health Centre,health_centre,Public,South,-2.679,29.8601,GPS
+Mukoma (ruhango) Health Centre,Health Centre,health_centre,Public,South,-2.2014,29.9458,GPS
+Mukura (Huye) Health Centre,Health Centre,health_centre,Public,South,-2.6461,29.7494,Geonames
+Munanira Health Centre,Health Centre,health_centre,Public,South,-2.2124,29.6097,GPS
+Munini (nyaruguru) Health Centre,Health Centre,health_centre,Public,South,-2.7137,29.5355,GPS
+Munini District Hospital,District Hospital,hospital,Public,South,-2.7134,29.5355,GPS
+Muremera (ruhango) Health Post,Health Post,health_post,Public,South,-2.2111,29.6107,Geonames
+Muremure Health Centre,Health Centre,health_centre,Public,South,-2.1546,29.62,GPS
+Musambira Health Centre,Health Centre,health_centre,Public,South,-2.048,29.8441,GPS
+Musebeya Health Centre,Health Centre,health_centre,Public,South,-2.425,29.4462,GPS
+Musha (gisagara) Health Centre,Health Centre,health_centre,Public,South,-2.5353,29.8593,GPS
+Mushishiro Health Centre,Health Centre,health_centre,Public,South,-2.0028,29.6845,GPS
+Mushubi Health Centre,Health Centre,health_centre,Public,South,-2.348,29.4448,GPS
+Mututu Health Centre,Health Centre,health_centre,Public,South,-2.3385,29.9379,Geonames
+Muyunzwe Health Centre,Health Centre,health_centre,Public,South,-2.1677,29.6612,GPS
+Mwendo (Gitwe) Health Centre,Health Centre,health_centre,Public,South,-2.1637,29.6887,GPS
+Mwendo (Ruhango) Health Post,Health Post,health_post,Public,South,-2.1636,29.6933,Geonames
+Mweya Health Centre,Health Centre,health_centre,Public,South,-2.3315,29.6426,GPS
+Ngara Health Centre,Health Centre,health_centre,Public,South,-2.387,29.6042,GPS
+Ngera Health Centre,Health Centre,health_centre,Public,South,-2.7135,29.6866,GPS
+Ngoma Health Centre,Health Centre,health_centre,Public,South,-2.7435,29.697,GPS
+Ntyazo Health Centre,Health Centre,health_centre,Public,South,-2.428,29.8854,GPS
+Nyabikenke Health Centre,Health Centre,health_centre,Public,South,-1.882,29.7698,GPS
+Nyabimata Health Centre,Health Centre,health_centre,Public,South,-2.6895,29.4444,GPS
+Nyabinoni Health Centre,Health Centre,health_centre,Public,South,-1.773,29.6833,GPS
+Nyagihamba Health Centre,Health Centre,health_centre,Public,South,-2.0919,29.8662,GPS
+Nyamagabe Health Centre,Health Centre,health_centre,Public,South,-2.483,29.584,GPS
+Nyamiyaga (Kamonyi) Health Centre,Health Centre,health_centre,Public,South,-1.8981,29.9044,Geonames
+Nyamiyaga (Nyanza) Health Centre,Health Centre,health_centre,Public,South,-2.3454,29.8725,GPS
+Nyamure Health Centre,Health Centre,health_centre,Public,South,-2.349,29.8482,GPS
+Nyamyumba Health Centre,Health Centre,health_centre,Public,South,-2.5833,29.5556,GPS
+Nyantanga Health Centre,Health Centre,health_centre,Public,South,-2.728,29.653,GPS
+Nyanza District Hospital,District Hospital,hospital,Public,South,-2.3526,29.7493,GPS
+Nyanza Health Centre,Health Centre,health_centre,Public,South,-2.3525,29.7487,GPS
+Nyarurama Health Centre,Health Centre,health_centre,Public,South,-2.2445,29.8739,GPS
+Nyarusange (muhanga) Health Centre,Health Centre,health_centre,Public,South,-2.0921,29.6838,GPS
+Nyarusange (nyanza) Health Centre,Health Centre,health_centre,Public,South,-2.3495,29.6892,GPS
+Nyarusiza Health Centre,Health Centre,health_centre,Public,South,-2.527,29.5776,GPS
+Nyarwungo Health Centre,Health Centre,health_centre,Public,South,-2.2962,29.4086,GPS
+Rango Health Centre,Health Centre,health_centre,Public,South,-2.6388,29.7458,GPS
+Remera Rukoma District Hospital,District Hospital,hospital,Public,South,-1.9387,29.9099,GPS
+Remera Rukoma Health Centre,Health Centre,health_centre,Public,South,-2.0186,29.9727,Geonames
+Rubona (huye) Health Centre,Health Centre,health_centre,Public,South,-2.477,29.7682,GPS
+Rugege Health Centre,Health Centre,health_centre,Public,South,-2.3683,29.3814,GPS
+Rugendabali Health Centre,Health Centre,health_centre,Public,South,-1.9485,29.6959,Geonames
+Ruhango Health Centre,Health Centre,health_centre,Public,South,-2.22,29.7814,GPS
+Ruhango Provincial Hospital,Provincial Hospital,hospital,Public,South,-2.1937,29.9055,GPS
+Ruhashya Health Centre,Health Centre,health_centre,Public,South,-2.4797,29.7293,GPS
+Ruheru Health Centre,Health Centre,health_centre,Public,South,-2.7476,29.454,GPS
+Runyombyi Health Centre,Health Centre,health_centre,Public,South,-2.7798,29.535,GPS
+Ruramba Health Centre,Health Centre,health_centre,Public,South,-2.5597,29.5396,GPS
+Rusatira-kinazi Health Centre,Health Centre,health_centre,Public,South,-2.4318,29.7744,GPS
+Rutobwe Health Centre,Health Centre,health_centre,Public,South,-1.9744,29.8001,GPS
+Ruyenzi Health Centre,Health Centre,health_centre,Public,South,-2.4249,29.8301,GPS
+Rwaniro Health Centre,Health Centre,health_centre,Public,South,-2.4589,29.7151,GPS
+Save Health Centre,Health Centre,health_centre,Public,South,-2.5459,29.7714,GPS
+Shaba (Nyamagabe) Health Centre,Health Centre,health_centre,Public,South,-2.5819,29.4636,Geonames
+Shyogwe Health Centre,Health Centre,health_centre,Public,South,-2.1257,29.7775,GPS
+Simbi Health Centre,Health Centre,health_centre,Public,South,-2.5137,29.6674,GPS
+Sovu Health Centre,Health Centre,health_centre,Public,South,-2.5638,29.7247,GPS
+Uwinkingi Health Centre,Health Centre,health_centre,Public,South,-2.4709,29.4497,GPS
+Arusha Health Centre,Health Centre,health_centre,Public,West,-1.6739,29.4122,GPS
+Bigogwe Health Centre,Health Centre,health_centre,Public,West,-1.6244,29.4237,GPS
+Bigugu Health Centre,Health Centre,health_centre,Public,West,-2.1886,29.3681,Geonames
+Biguhu Health Centre,Health Centre,health_centre,Public,West,-2.2228,29.4892,GPS
+Birambo Health Centre,Health Centre,health_centre,Public,West,-2.1447,29.5221,GPS
+Birembo Health Centre,Health Centre,health_centre,Public,West,-1.6917,29.5251,GPS
+Biruyi Health Centre,Health Centre,health_centre,Public,West,-1.851,29.3164,GPS
+Bisesero (Karongi) Health Centre,Health Centre,health_centre,Public,West,-2.1776,29.3359,GPS
+Bitenga Health Centre,Health Centre,health_centre,Public,West,-1.8477,29.4095,GPS
+Bubazi Health Centre,Health Centre,health_centre,Public,West,-2.0727,29.4323,GPS
+Bugarama (Rusizi) Health Centre,Health Centre,health_centre,Public,West,-2.643,29.0113,GPS
+Bugeshi Health Centre,Health Centre,health_centre,Public,West,-1.5377,29.3676,GPS
+Bungwe (Ngororero) Fosacom Community-owned health facility,Health Post,health_post,CBO,West,-1.9141,29.4818,Combination
+Busasamana Health Centre,Health Centre,health_centre,Public,West,-1.604,29.3449,GPS
+Bushenge Health Centre,Health Centre,health_centre,Public,West,-2.449,28.9855,GPS
+Bushenge Provincial Hospital,Provincial Hospital,hospital,Public,West,-2.4451,28.9858,GPS
+Busigari Health Centre,Health Centre,health_centre,Public,West,-1.639,29.2935,Geonames
+Bweyeye Health Centre,Health Centre,health_centre,Public,West,-2.6179,29.214,GPS
+Byahi (Rubavu) Health Centre,Health Centre,health_centre,Public,West,-1.6631,29.2646,GPS
+Crete Congo Nil Health Centre,Health Centre,health_centre,Public,West,-1.964,29.386,GPS
+Cyimbili Health Centre,Health Centre,health_centre,Public,West,-1.8277,29.2926,GPS
+Cyivugiza (Nyamasheke) Health Centre,Health Centre,health_centre,Public,West,-2.2974,29.2571,Geonames
+Gacuba Ii Health Centre,Health Centre,health_centre,Public,West,-1.6794,29.2642,GPS
+Gakamba Health Centre,Health Centre,health_centre,Public,West,-1.7318,29.4884,GPS
+Gashonyi Health Centre,Health Centre,health_centre,CBO,West,-1.7626,29.6477,GPS
+Gashubi Health Centre,Health Centre,health_centre,Public,West,-1.9763,29.55,GPS
+Gasiza Fosacom Community-owned health facility,Health Post,health_post,CBO,West,-1.8183,29.5082,GPS
+Gatare (Macuba) Health Centre,Health Centre,health_centre,Public,West,-2.3016,29.2154,GPS
+Gatare (Twumba) Health Centre,Health Centre,health_centre,Public,West,-2.2256,29.3095,GPS
+Gatumba Fosacom Community-owned health facility,Health Post,health_post,CBO,West,-1.929,29.6481,GPS
+Giheke Health Centre,Health Centre,health_centre,Public,West,-2.4744,28.9711,GPS
+Gihundwe District Hospital,District Hospital,hospital,Public,West,-2.483,28.9147,GPS
+Gihundwe Health Centre,Health Centre,health_centre,Public,West,-2.4832,28.9148,GPS
+Gikundamvura Health Centre,Health Centre,health_centre,Public,West,-2.6268,29.043,Geonames
+Gisakura Health Centre,Health Centre,health_centre,Public,West,-2.453,29.0881,GPS
+Gisenyi District Hospital,District Hospital,hospital,Public,West,-1.7021,29.2623,GPS
+Gisenyi Health Centre,Health Centre,health_centre,Public,West,-1.7114,29.2627,GPS
+Gisovu Health Centre,Health Centre,health_centre,Public,West,-2.2345,29.3596,GPS
+Hanika (Nyamasheke) Health Centre,Health Centre,health_centre,Public,West,-2.2914,29.1881,GPS
+Hindiro Health Centre,Health Centre,health_centre,CBO,West,-1.8119,29.6197,GPS
+Islamic (Bugarama) Health Centre,Health Centre,health_centre,Public,West,-2.6955,29.0122,GPS
+Iwawa Health Centre,Health Centre,health_centre,Public,West,-1.9307,29.1459,Google Earth
+Jenda (Nyabihu) Health Post,Health Post,health_post,Public,West,-1.6264,29.4697,GPS
+Jomba Health Centre,Health Centre,health_centre,Public,West,-1.7094,29.5948,GPS
+Kabari (Rubavu) Health Centre,Health Centre,health_centre,Public,West,-1.6423,29.3839,GPS
+Kabatwa Health Centre,Health Centre,health_centre,Public,West,-1.5496,29.3925,GPS
+Kabaya District Hospital,District Hospital,hospital,Public,West,-1.7472,29.5373,GPS
+Kabaya Health Centre,Health Centre,health_centre,Public,West,-1.7473,29.5379,GPS
+Kabona Health Centre,Health Centre,health_centre,Public,West,-1.9436,29.4876,GPS
+Kageyo (ngororero) Health Centre,Health Centre,health_centre,CBO,West,-1.871,29.5914,GPS
+Kamonyi (ruharambuga) Health Centre,Health Centre,health_centre,Public,West,-2.4465,29.0207,GPS
+Karambi (nyamasheke) Health Centre,Health Centre,health_centre,Public,West,-2.3139,29.2479,GPS
+Karambo (rubavu) Health Centre,Health Centre,health_centre,Public,West,-1.7166,29.3774,GPS
+Kareba Health Centre,Health Centre,health_centre,Public,West,-1.5834,29.4763,GPS
+Karengera Health Centre,Health Centre,health_centre,Public,West,-2.2608,29.2219,GPS
+Karora Health Centre,Health Centre,health_centre,Public,West,-2.087,29.2908,GPS
+Karumbi Health Centre,Health Centre,health_centre,Public,West,-1.8649,29.4512,GPS
+Kayove Health Centre,Health Centre,health_centre,Public,West,-1.8872,29.3437,GPS
+Kibingo (nyamasheke) Health Centre,Health Centre,health_centre,Public,West,-2.1995,29.2612,GPS
+Kibingo (rutsiro) Health Centre,Health Centre,health_centre,Public,West,-1.9964,29.3572,GPS
+Kibogora District Hospital,District Hospital,hospital,Public,West,-2.3262,29.1322,GPS
+Kibogora Health Centre,Health Centre,health_centre,Public,West,-2.3307,29.1373,GPS
+Kibuye Health Centre,Health Centre,health_centre,Public,West,-2.068,29.3453,GPS
+Kibuye Referral Hospital,Referral Hospital,hospital,Public,West,-2.067,29.3463,GPS
+Kigufi Health Centre,Health Centre,health_centre,Public,West,-1.751,29.2786,GPS
+Kinihira (rutsiro) Health Centre,Health Centre,health_centre,Public,West,-1.832,29.3464,GPS
+Kintobo Health Centre,Health Centre,health_centre,Public,West,-1.6059,29.5521,GPS
+Kinunu Health Centre,Health Centre,health_centre,Public,West,-1.9078,29.2944,GPS
+Kirambo (gitesi) Health Centre,Health Centre,health_centre,Public,West,-2.1117,29.4219,GPS
+Kirinda District Hospital,District Hospital,hospital,Public,West,-1.9349,29.6253,GPS
+Kirinda Health Centre,Health Centre,health_centre,Public,West,-2.1854,29.5769,GPS
+Kivumu (rutsiro) Health Centre,Health Centre,health_centre,Public,West,-1.7767,29.3207,GPS
+Kiziguro (ngororero) Fosacom Community-owned health facility,Health Post,health_post,CBO,West,-1.7866,29.6614,Geonames
+Kora Health Centre,Health Centre,health_centre,Public,West,-1.6129,29.4493,GPS
+Mabuye Fosacom Community-owned health facility,Health Post,health_post,CBO,West,-1.9152,29.519,GPS
+Mahembe Health Centre,Health Centre,health_centre,Public,West,-2.2224,29.2841,GPS
+Mashesha Health Centre,Health Centre,health_centre,Public,West,-2.5968,29.0073,GPS
+Mibilizi District Hospital,District Hospital,hospital,Public,West,-2.5676,28.9537,GPS
+Mibilizi Health Centre,Health Centre,health_centre,Public,West,-2.568,28.9543,GPS
+Mont Cyangugu Health Centre,Health Centre,health_centre,Public,West,-2.4708,28.9131,Google Earth
+Mpembe Health Centre,Health Centre,health_centre,Public,West,-2.1178,29.2655,GPS
+Mubuga Health Centre,Health Centre,health_centre,Public,West,-2.133,29.3142,GPS
+Mudende Health Centre,Health Centre,health_centre,Public,West,-1.6043,29.3768,GPS
+Mugera Health Centre,Health Centre,health_centre,Public,West,-2.3903,29.0351,GPS
+Mugonero District Hospital,District Hospital,hospital,Public,West,-2.1808,29.2927,GPS
+Mugonero Health Centre,Health Centre,health_centre,Public,West,-2.1822,29.2929,GPS
+Muhororo District Hospital,District Hospital,hospital,Public,West,-1.9349,29.6253,GPS
+Muhororo Health Centre,Health Centre,health_centre,Public,West,-1.9335,29.6268,GPS
+Mukoma (nyamasheke) Health Centre,Health Centre,health_centre,Public,West,-2.3632,29.0115,GPS
+Mukungu Health Centre,Health Centre,health_centre,Public,West,-2.213,29.4239,GPS
+Mukura Health Centre,Health Centre,health_centre,Public,West,-2.0084,29.4869,GPS
+Munzanga Health Centre,Health Centre,health_centre,Public,West,-2.114,29.5835,GPS
+Muramba Health Centre,Health Centre,health_centre,Public,West,-1.7706,29.6125,GPS
+Murara Health Centre,Health Centre,health_centre,Public,West,-1.6724,29.2559,GPS
+Murunda District Hospital,District Hospital,hospital,Public,West,-1.9068,29.3761,GPS
+Murunda Health Centre,Health Centre,health_centre,Public,West,-1.9152,29.3767,GPS
+Musango Health Centre,Health Centre,health_centre,Public,West,-2.1742,29.4362,GPS
+Musasa Health Centre,Health Centre,health_centre,Public,West,-1.962,29.3487,GPS
+Mushaka Health Centre,Health Centre,health_centre,Public,West,-2.6377,28.9531,GPS
+Mushubati Health Centre,Health Centre,health_centre,Public,West,-2.0127,29.3999,GPS
+Mutaho (nyabihu) Health Post,Health Post,health_post,Public,West,-1.6811,29.4695,GPS
+Muyange Health Centre,Health Centre,health_centre,Public,West,-2.3335,29.0223,GPS
+Mwendo (karongi) Health Centre,Health Centre,health_centre,Public,West,-2.1849,29.5104,GPS
+Mwezi Health Centre,Health Centre,health_centre,Public,West,-2.5206,29.0304,GPS
+Mwiyanike Health Centre,Health Centre,health_centre,Public,West,-1.656,29.5118,GPS
+Ndaro Fosacom Community-owned health facility,Health Post,health_post,CBO,West,-2.0053,29.6083,GPS
+Ngange Health Centre,Health Centre,health_centre,Public,West,-2.2989,29.2576,GPS
+Nkanka Health Centre,Health Centre,health_centre,Public,West,-2.4269,28.9289,GPS
+Nkombo Health Centre,Health Centre,health_centre,Public,West,-2.4054,28.8947,GPS
+Nkungu Health Centre,Health Centre,health_centre,Public,West,-2.5425,29.0067,GPS
+Ntaganzwa Health Centre,Health Centre,health_centre,Public,West,-1.899,29.6161,GPS
+Ntobwe Health Centre,Health Centre,health_centre,Public,West,-1.9765,29.6018,GPS
+Nyabirasi Health Centre,Health Centre,health_centre,Public,West,-1.7619,29.3494,GPS
+Nyabitimbo Health Centre,Health Centre,health_centre,Public,West,-2.5601,29.0699,GPS
+Nyakabuye Health Centre,Health Centre,health_centre,Public,West,-2.5645,29.0274,Google Earth
+Nyakarenzo Health Centre,Health Centre,health_centre,Public,West,-2.5404,28.9151,GPS
+Nyakigezi Health Centre,Health Centre,health_centre,Public,West,-1.628,29.6327,GPS
+Nyakiliba Health Centre,Health Centre,health_centre,Public,West,-1.6313,29.6089,GPS
+Nyakiriba Health Centre,Health Centre,health_centre,Public,West,-1.6864,29.3502,Geonames
+Nyamasheke Health Centre,Health Centre,health_centre,Public,West,-2.3412,29.0899,GPS
+Nyamisa Fosacom Community-owned health facility,Health Post,health_post,CBO,West,-1.9404,29.6266,Combination
+Nyange A Health Centre,Health Centre,health_centre,Public,West,-1.8359,29.6463,GPS
+Nyange B Health Centre,Health Centre,health_centre,Public,West,-2.0533,29.5961,GPS
+Nyundo (rubavu) Health Centre,Health Centre,health_centre,Public,West,-1.7029,29.3318,GPS
+Ramba Health Centre,Health Centre,health_centre,Public,West,-1.876,29.5295,GPS
+Rambura Health Centre,Health Centre,health_centre,Public,West,-1.6795,29.5208,GPS
+Rangiro Health Centre,Health Centre,health_centre,Public,West,-2.407,29.1664,GPS
+Rubaya (ngororera) Health Centre,Health Centre,health_centre,Public,West,-1.7765,29.5032,GPS
+Rubengera Health Centre,Health Centre,health_centre,Public,West,-2.041,29.4131,GPS
+Rubona (ngororera) Health Centre,Health Centre,health_centre,Public,West,-1.961,29.6524,GPS
+Rufungo Health Centre,Health Centre,health_centre,Public,West,-2.0677,29.5377,GPS
+Rugabano Health Centre,Health Centre,health_centre,Public,West,-2.1019,29.4851,GPS
+Rugari Fosacom Community-owned health facility,Health Post,health_post,CBO,West,-1.905,29.5447,GPS
+Ruheru (kanjongo Nyamasheke) Health Centre,Health Centre,health_centre,Public,West,-2.3519,29.17,GPS
+Ruhunga Fosacom Community-owned health facility,Health Post,health_post,CBO,West,-1.8644,29.6444,GPS
+Rurembo Health Centre,Health Centre,health_centre,Public,West,-1.6596,29.5751,GPS
+Rusizi Health Centre,Health Centre,health_centre,Public,West,-2.493,28.893,GPS
+Rususa Health Centre,Health Centre,health_centre,Public,West,-1.8409,29.6309,GPS
+Rutsiro Health Centre,Health Centre,health_centre,Public,West,-1.9152,29.457,GPS
+Rwankeri Health Centre,Health Centre,health_centre,Public,West,-1.586,29.5344,GPS
+Rwinzuki Health Centre,Health Centre,health_centre,Public,West,-2.6383,28.9348,Geonames
+Shyira District Hospital,District Hospital,hospital,Public,West,-1.682,29.6291,GPS
+Shyira Health Centre,Health Centre,health_centre,Public,West,-1.679,29.5208,GPS
+Yove Health Centre,Health Centre,health_centre,Public,West,-2.4066,29.1992,GPS
