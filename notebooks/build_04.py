@@ -274,7 +274,7 @@ Province still gets most of the sites (printed above). **Before using any site i
 - **Any inhabited cell can host a centre.** Land, road access, building cost and staff are ignored. The sites are
   *areas to look at*, not plots to build on.
 - **No capacity limit.** A centre is assumed to serve everyone within reach, however many people that is. Rwanda's
-  planning norms on catchment size are not modelled (TODO: find the official norm before discussing it).
+  planning norms on catchment size were not reviewed or modelled.
 - **Walking only, 1-hour threshold.** Both are choices, and a different threshold would move some sites.
 - **Greedy is not guaranteed to be optimal.** It is close for problems like this, but a different method could find
   slightly better combinations.

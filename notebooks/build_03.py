@@ -327,8 +327,8 @@ means a longer walk), so it isn't an explanation by itself.
 
 Together this fits the idea that health centres were spread more by **population** than by **distance**, which
 leaves sparse rural areas with long walks. But this notebook can't show *why* centres are where they are. That
-would need the Ministry of Health's planning rules (TODO: find the official catchment norms before claiming
-anything about them). It also points to the next step: in sparse districts, a new centre reaches fewer people
+would need the Ministry of Health's planning rules on catchment size, which this project did not review. It also
+points to the next step: in sparse districts, a new centre reaches fewer people
 but saves each of them a lot of walking, which is exactly the trade-off the placement step (notebook 04) has to
 handle."""),
     md("""## 5. Checkpoint 2: key numbers
